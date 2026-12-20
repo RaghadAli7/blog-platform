@@ -63,23 +63,22 @@ Frontend runs at `http://localhost:5173`.
 |------|-------|----------|
 | Admin | admin@example.com | password |
 | Author | john@example.com | password |
-## Screenshots
+## Screenshots## Screenshots
 
 ### Home
-![Home](/screenshots/home.png)
+![Home](https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/home.png)
 
 ### Post Detail with Comments
-![Post Detail](/screenshots/post-detail.png)
+![Post Detail](https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/post-detail.png)
 
 ### Admin Dashboard
-![Dashboard](/screenshots/dashboard.png)
+![Dashboard](https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/dashboard.png)
 
 ### Comments Management
-![Comments](/screenshots/comments.png)
+![Comments](https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/comments.png)
 
 ### Post Detail (2)
-![Post Detail 2](/screenshots/post-detail2.png)
-
+![Post Detail 2](https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/post-detail2.png)
 
 ## Documentation
 
