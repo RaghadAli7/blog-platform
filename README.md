@@ -66,8 +66,20 @@ Frontend runs at `http://localhost:5173`.
 
 ## Screenshots
 
-*Screenshots will be added here.*
+### Home
+![Home](screenshots/home.png)
 
+### Post Detail 
+![Post Detail](screenshots/post-detail.png)
+
+### Post Detail with Comments
+![Post Detail2](screenshots/post-detail2.png)
+
+### Admin Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Comments Management
+![Comments](screenshots/comments.png)
 ## Documentation
 
 - Backend README: [`blog-api/README.md`](blog-api/README.md)
