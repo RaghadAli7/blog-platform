@@ -66,19 +66,19 @@ Frontend runs at `http://localhost:5173`.
 ## Screenshots
 
 ### Home
-<img src="https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/home.png" alt="Home" width="800" />
+![Home](screenshots/home.png)
 
 ### Post Detail with Comments
-<img src="https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/post-detail.png" alt="Post Detail" width="800" />
+![Post Detail](screenshots/post-detail.png)
 
 ### Admin Dashboard
-<img src="https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/dashboard.png" alt="Dashboard" width="800" />
+![Dashboard](screenshots/dashboard.png)
 
 ### Comments Management
-<img src="https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/comments.png" alt="Comments" width="800" />
+![Comments](screenshots/comments.png)
 
 ### Post Detail (2)
-<img src="https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/post-detail2.png" alt="Post Detail 2" width="800" />
+![Post Detail 2](screenshots/post-detail2.png)
 ## Documentation
 
 - Backend README: [`blog-api/README.md`](blog-api/README.md)
