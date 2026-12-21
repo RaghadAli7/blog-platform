@@ -63,23 +63,22 @@ Frontend runs at `http://localhost:5173`.
 |------|-------|----------|
 | Admin | admin@example.com | password |
 | Author | john@example.com | password |
-## Screenshots## Screenshots
+## Screenshots
 
 ### Home
-![Home](https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/home.png)
+<img src="https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/home.png" alt="Home" width="800" />
 
 ### Post Detail with Comments
-![Post Detail](https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/post-detail.png)
+<img src="https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/post-detail.png" alt="Post Detail" width="800" />
 
 ### Admin Dashboard
-![Dashboard](https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/dashboard.png)
+<img src="https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/dashboard.png" alt="Dashboard" width="800" />
 
 ### Comments Management
-![Comments](https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/comments.png)
+<img src="https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/comments.png" alt="Comments" width="800" />
 
 ### Post Detail (2)
-![Post Detail 2](https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/post-detail2.png)
-
+<img src="https://raw.githubusercontent.com/RaghadAli7/blog-platform/main/screenshots/post-detail2.png" alt="Post Detail 2" width="800" />
 ## Documentation
 
 - Backend README: [`blog-api/README.md`](blog-api/README.md)
